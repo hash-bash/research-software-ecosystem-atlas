@@ -1,0 +1,1 @@
+{"tool_name":"pytorch","contents":["biotools"],"fetched_metadata":{"biotools":{"id":"pytorch","home":"https://pytorch.org/","license":"BSD-3-Clause","summary":"PyTorch is an optimized tensor library for deep learning using GPUs and CPUs.","addition_date":"2021-05-27T09:00:56Z","last_update_date":"2021-08-02T10:32:16Z","tool_type":["Library"]}}}
